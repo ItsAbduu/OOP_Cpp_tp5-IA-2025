@@ -1,0 +1,38 @@
+# Compiled object files
+*.o
+*.obj
+*.lo
+*.slo
+
+# Precompiled headers
+*.gch
+*.pch
+
+# Compiled dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Compiled static libraries
+*.a
+*.lib
+
+# Executables and binaries
+*.exe
+*.out
+*.app
+
+# Build directories
+build/
+cmake-build-*/
+Debug/
+Release/
+
+# IDE and editor metadata
+.vscode/
+.idea/
+*.code-workspace
+
+# OS generated files
+.DS_Store
+Thumbs.db
